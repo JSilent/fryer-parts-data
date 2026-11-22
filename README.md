@@ -6,7 +6,7 @@ Assembled from publicly available OEM parts manuals, distributor catalogs and in
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23613053.svg)](https://doi.org/10.5281/zenodo.23613053)
 
-**Archived versions (concept DOI, always latest):** [10.5281/zenodo.23613053](https://doi.org/10.5281/zenodo.23613053)
+**Archived versions (concept DOI, always latest):** [10.5281/zenodo.23613053](https://doi.org/10.5281/zenodo.23613053) — latest = v2026-11 (2026-11-15): [10.5281/zenodo.24247597](https://doi.org/10.5281/zenodo.24247597)
 **Full reference site:** https://fryerparts.pages.dev
 **Field notes:** [Your MCP server returns HTTP 200 and still doesn't work](https://dev.to/kyle_xue/your-mcp-server-returns-http-200-and-still-doesnt-work-5354) — what broke when real clients called `/mcp`, and the two release gates that catch it.
 
